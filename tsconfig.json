@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2020",                       /* Specify ECMAScript target version */
-    "module": "CommonJS",                     /* Specify module code generation for Node.js compatibility */
+    "module": "ES2020",                       /* Preserve imports for bundling ESM dependencies */
     "moduleResolution": "node",               /* Use Node.js-style module resolution */
     "ignoreDeprecations": "6.0",             /* Keep TypeScript 6 compatibility for node10 module resolution alias */
     "outDir": "./lib",                        /* Redirect output structure to the directory */
